@@ -1,0 +1,10 @@
+import React from 'react';
+import { render, screen, fireEvent } from '@testing-library/react';
+import { CatalogCards } from '../pages/Catalog';
+jest.mock('../services/endpoints', () => ({}));
+jest.mock('../services/api', () => ({ errorMessage: () => 'Request failed' }));
+const course={courseId:1,courseName:'C# Basics',description:'Learn C#',categoryName:'Programming',creatorName:'Demo Teacher',resourceCount:2};
+test('renders course data',()=>{render(<CatalogCards rows={[course]} kind="course" isTeacher={false}/>);expect(screen.getByText('C# Basics')).toBeInTheDocument();expect(screen.getByText('2 resources')).toBeInTheDocument();});
+test('student cannot see mutation buttons',()=>{render(<CatalogCards rows={[course]} kind="course" isTeacher={false}/>);expect(screen.queryByRole('button',{name:/edit/i})).not.toBeInTheDocument();expect(screen.queryByRole('button',{name:/delete/i})).not.toBeInTheDocument();});
+test('teacher edit and delete controls invoke callbacks',()=>{const edit=jest.fn(),remove=jest.fn();render(<CatalogCards rows={[course]} kind="course" isTeacher onEdit={edit} onDelete={remove}/>);fireEvent.click(screen.getByRole('button',{name:'Edit C# Basics'}));fireEvent.click(screen.getByRole('button',{name:'Delete C# Basics'}));expect(edit).toHaveBeenCalledWith(course);expect(remove).toHaveBeenCalledWith(course);});
+test('unsafe resource links are not rendered',()=>{render(<CatalogCards kind="resource" isTeacher={false} rows={[{resourceId:2,title:'Bad',courseName:'C#',resourceUrl:'javascript:alert(1)'}]}/>);expect(screen.queryByRole('link')).not.toBeInTheDocument();});

@@ -1,0 +1,12 @@
+import React from 'react';
+import { render, screen, waitFor } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
+import Dashboard, { DashboardStats } from '../pages/Dashboard';
+import { dashboardApi } from '../services/endpoints';
+jest.mock('../services/endpoints',()=>({dashboardApi:{get:jest.fn()}}));
+jest.mock('../services/api',()=>({errorMessage:()=> 'Request failed'}));
+jest.mock('../context/AuthContext',()=>({useAuth:()=>({user:{name:'Demo Teacher',designation:'Teacher'},isTeacher:true})}));
+const stats={totalCourses:4,totalResources:3,totalCategories:5,totalUsers:2,totalTeachers:1,totalStudents:1,coursesByCategory:[{categoryId:1,categoryName:'Programming',courseCount:4}]};
+test('teacher sees user statistics',()=>{render(<DashboardStats stats={stats} isTeacher/>);expect(screen.getByText('Total users')).toBeInTheDocument();});
+test('student does not see teacher-only statistics',()=>{render(<DashboardStats stats={stats} isTeacher={false}/>);expect(screen.queryByText('Total users')).not.toBeInTheDocument();expect(screen.getByText('Courses')).toBeInTheDocument();});
+test('dashboard calls API and renders category result',async()=>{dashboardApi.get.mockResolvedValue(stats);render(<MemoryRouter><Dashboard/></MemoryRouter>);await waitFor(()=>expect(screen.getByText('Programming')).toBeInTheDocument());expect(dashboardApi.get).toHaveBeenCalled();});

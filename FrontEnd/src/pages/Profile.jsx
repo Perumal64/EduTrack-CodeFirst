@@ -1,0 +1,4 @@
+import React from 'react';
+import { useAuth } from '../context/AuthContext';
+import { PageHeader } from '../components/Common';
+export default function Profile(){const {user}=useAuth();return <><PageHeader title="Your profile" description="Account information and access level."/><section className="panel profile"><div className="profile-avatar">{user.name?.[0]}</div><h2>{user.name}</h2><span className="pill">{user.designation}</span><dl>{[['Full name',user.name],['Email',user.email],['Date of birth',user.dateOfBirth],['Designation',user.designation],['User ID',user.userId]].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><p className="muted">{user.designation==='Teacher'?'You can manage courses and resources.':'Your learning access is read-only.'}</p></section></>}

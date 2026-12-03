@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="acf33621-c406-4ab7-b5ed-14f08057f856" name="perumal.senthil@PSILENL131 2026-12-04 00:37:36" runUser="PSIOG\perumal.senthil" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T00:37:37.0016811+05:30" queuing="2026-12-04T00:37:37.0016818+05:30" start="2026-12-04T00:37:24.8070498+05:30" finish="2026-12-04T00:37:55.8235296+05:30" />
+  <TestSettings name="default" id="4cdc35f2-90be-48d3-856e-c00053f424a6">
+    <Deployment runDeploymentRoot="perumal.senthil_PSILENL131_2026-12-04_00_37_36" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ae01801b-cb3f-41de-a2b4-26af461460be" testId="5d56e9a0-a656-54f8-29d5-db52f9c15234" testName="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E06_LogoutAndProtectedRoute" computerName="PSILENL131" duration="00:00:03.1280839" startTime="2026-12-04T00:37:51.9131841+05:30" endTime="2026-12-04T00:37:51.9131845+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ae01801b-cb3f-41de-a2b4-26af461460be" />
+    <UnitTestResult executionId="abc79906-3ca9-4505-a372-cb1c5530c8dc" testId="57a35f6e-b58b-e841-ddcb-3e4894a28f3f" testName="EduTrack.CodeFirst.SeleniumTests.Tests.StudentWorkflowTests.E2E05_StudentReadOnlyAccess" computerName="PSILENL131" duration="00:00:03.8431623" startTime="2026-12-04T00:37:55.7568896+05:30" endTime="2026-12-04T00:37:55.7568899+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="abc79906-3ca9-4505-a372-cb1c5530c8dc" />
+    <UnitTestResult executionId="7b42e653-97f0-45e8-abc3-dc0a07a78439" testId="1192e0c3-9422-398f-927b-d46dfbc71a15" testName="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E01_RegisterTeacher" computerName="PSILENL131" duration="00:00:04.2753940" startTime="2026-12-04T00:37:41.2266370+05:30" endTime="2026-12-04T00:37:41.2266374+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7b42e653-97f0-45e8-abc3-dc0a07a78439" />
+    <UnitTestResult executionId="1b5b2e25-4ee0-4b1f-ac0d-5f18f12057ad" testId="dc37b626-0015-eabb-281e-b5b12f561db2" testName="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E03_TeacherLoginAndDashboard" computerName="PSILENL131" duration="00:00:03.2820730" startTime="2026-12-04T00:37:48.7848684+05:30" endTime="2026-12-04T00:37:48.7848702+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1b5b2e25-4ee0-4b1f-ac0d-5f18f12057ad" />
+    <UnitTestResult executionId="e3c10d0f-a426-4af2-8716-2af5a2e1087c" testId="8e7c90e7-bb80-183a-e763-105f1f8f3202" testName="EduTrack.CodeFirst.SeleniumTests.Tests.TeacherWorkflowTests.E2E04_TeacherCourseAndResourceCrud" computerName="PSILENL131" duration="00:00:11.5455662" startTime="2026-12-04T00:37:36.9487720+05:30" endTime="2026-12-04T00:37:36.9488017+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3c10d0f-a426-4af2-8716-2af5a2e1087c" />
+    <UnitTestResult executionId="bae33f3d-6644-4c33-a019-40d56f696c89" testId="86344250-6bc9-7495-85f6-aeb0cb3c2848" testName="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E02_RegisterStudent" computerName="PSILENL131" duration="00:00:04.2755495" startTime="2026-12-04T00:37:45.5024574+05:30" endTime="2026-12-04T00:37:45.5024584+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bae33f3d-6644-4c33-a019-40d56f696c89" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E06_LogoutAndProtectedRoute" storage="c:\users\perumal.senthil\source\repos\edutrack.codefirst\edutrack.codefirst.seleniumtests\bin\debug\net9.0\edutrack.codefirst.seleniumtests.dll" id="5d56e9a0-a656-54f8-29d5-db52f9c15234">
+      <Execution id="ae01801b-cb3f-41de-a2b4-26af461460be" />
+      <TestMethod codeBase="C:\Users\perumal.senthil\source\repos\EduTrack.CodeFirst\EduTrack.CodeFirst.SeleniumTests\bin\Debug\net9.0\EduTrack.CodeFirst.SeleniumTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests" name="E2E06_LogoutAndProtectedRoute" />
+    </UnitTest>
+    <UnitTest name="EduTrack.CodeFirst.SeleniumTests.Tests.StudentWorkflowTests.E2E05_StudentReadOnlyAccess" storage="c:\users\perumal.senthil\source\repos\edutrack.codefirst\edutrack.codefirst.seleniumtests\bin\debug\net9.0\edutrack.codefirst.seleniumtests.dll" id="57a35f6e-b58b-e841-ddcb-3e4894a28f3f">
+      <Execution id="abc79906-3ca9-4505-a372-cb1c5530c8dc" />
+      <TestMethod codeBase="C:\Users\perumal.senthil\source\repos\EduTrack.CodeFirst\EduTrack.CodeFirst.SeleniumTests\bin\Debug\net9.0\EduTrack.CodeFirst.SeleniumTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="EduTrack.CodeFirst.SeleniumTests.Tests.StudentWorkflowTests" name="E2E05_StudentReadOnlyAccess" />
+    </UnitTest>
+    <UnitTest name="EduTrack.CodeFirst.SeleniumTests.Tests.TeacherWorkflowTests.E2E04_TeacherCourseAndResourceCrud" storage="c:\users\perumal.senthil\source\repos\edutrack.codefirst\edutrack.codefirst.seleniumtests\bin\debug\net9.0\edutrack.codefirst.seleniumtests.dll" id="8e7c90e7-bb80-183a-e763-105f1f8f3202">
+      <Execution id="e3c10d0f-a426-4af2-8716-2af5a2e1087c" />
+      <TestMethod codeBase="C:\Users\perumal.senthil\source\repos\EduTrack.CodeFirst\EduTrack.CodeFirst.SeleniumTests\bin\Debug\net9.0\EduTrack.CodeFirst.SeleniumTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="EduTrack.CodeFirst.SeleniumTests.Tests.TeacherWorkflowTests" name="E2E04_TeacherCourseAndResourceCrud" />
+    </UnitTest>
+    <UnitTest name="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E01_RegisterTeacher" storage="c:\users\perumal.senthil\source\repos\edutrack.codefirst\edutrack.codefirst.seleniumtests\bin\debug\net9.0\edutrack.codefirst.seleniumtests.dll" id="1192e0c3-9422-398f-927b-d46dfbc71a15">
+      <Execution id="7b42e653-97f0-45e8-abc3-dc0a07a78439" />
+      <TestMethod codeBase="C:\Users\perumal.senthil\source\repos\EduTrack.CodeFirst\EduTrack.CodeFirst.SeleniumTests\bin\Debug\net9.0\EduTrack.CodeFirst.SeleniumTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests" name="E2E01_RegisterTeacher" />
+    </UnitTest>
+    <UnitTest name="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E02_RegisterStudent" storage="c:\users\perumal.senthil\source\repos\edutrack.codefirst\edutrack.codefirst.seleniumtests\bin\debug\net9.0\edutrack.codefirst.seleniumtests.dll" id="86344250-6bc9-7495-85f6-aeb0cb3c2848">
+      <Execution id="bae33f3d-6644-4c33-a019-40d56f696c89" />
+      <TestMethod codeBase="C:\Users\perumal.senthil\source\repos\EduTrack.CodeFirst\EduTrack.CodeFirst.SeleniumTests\bin\Debug\net9.0\EduTrack.CodeFirst.SeleniumTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests" name="E2E02_RegisterStudent" />
+    </UnitTest>
+    <UnitTest name="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests.E2E03_TeacherLoginAndDashboard" storage="c:\users\perumal.senthil\source\repos\edutrack.codefirst\edutrack.codefirst.seleniumtests\bin\debug\net9.0\edutrack.codefirst.seleniumtests.dll" id="dc37b626-0015-eabb-281e-b5b12f561db2">
+      <Execution id="1b5b2e25-4ee0-4b1f-ac0d-5f18f12057ad" />
+      <TestMethod codeBase="C:\Users\perumal.senthil\source\repos\EduTrack.CodeFirst\EduTrack.CodeFirst.SeleniumTests\bin\Debug\net9.0\EduTrack.CodeFirst.SeleniumTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="EduTrack.CodeFirst.SeleniumTests.Tests.AuthenticationTests" name="E2E03_TeacherLoginAndDashboard" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="5d56e9a0-a656-54f8-29d5-db52f9c15234" executionId="ae01801b-cb3f-41de-a2b4-26af461460be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57a35f6e-b58b-e841-ddcb-3e4894a28f3f" executionId="abc79906-3ca9-4505-a372-cb1c5530c8dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1192e0c3-9422-398f-927b-d46dfbc71a15" executionId="7b42e653-97f0-45e8-abc3-dc0a07a78439" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dc37b626-0015-eabb-281e-b5b12f561db2" executionId="1b5b2e25-4ee0-4b1f-ac0d-5f18f12057ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8e7c90e7-bb80-183a-e763-105f1f8f3202" executionId="e3c10d0f-a426-4af2-8716-2af5a2e1087c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="86344250-6bc9-7495-85f6-aeb0cb3c2848" executionId="bae33f3d-6644-4c33-a019-40d56f696c89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="6" executed="6" passed="6" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.22)&#xD;
+[xUnit.net 00:00:00.08]   Discovering: EduTrack.CodeFirst.SeleniumTests&#xD;
+[xUnit.net 00:00:00.11]   Discovered:  EduTrack.CodeFirst.SeleniumTests&#xD;
+[xUnit.net 00:00:00.11]   Starting:    EduTrack.CodeFirst.SeleniumTests&#xD;
+[xUnit.net 00:00:30.51]   Finished:    EduTrack.CodeFirst.SeleniumTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

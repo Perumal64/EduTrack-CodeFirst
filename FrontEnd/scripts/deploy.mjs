@@ -1,0 +1,12 @@
+import { cp, mkdir, rm, access } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+const root = fileURLToPath(new URL('../', import.meta.url));
+const api = path.resolve(root, '../EduTrack.CodeFirst.API');
+await access(path.join(api, 'EduTrack.CodeFirst.API.csproj'));
+await access(path.join(root, 'dist', 'index.html'));
+const target = path.join(api, 'wwwroot', 'edutrack');
+await rm(target, { recursive: true, force: true });
+await mkdir(target, { recursive: true });
+await cp(path.join(root, 'dist'), target, { recursive: true });
+console.log('Frontend copied to ' + target);
